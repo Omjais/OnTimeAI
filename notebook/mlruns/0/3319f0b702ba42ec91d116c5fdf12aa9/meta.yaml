@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/omj48/OneDrive/Desktop/Labmentix%20projects/OnTimeAI/notebook/mlruns/0/3319f0b702ba42ec91d116c5fdf12aa9/artifacts
+end_time: 1758770425924
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3319f0b702ba42ec91d116c5fdf12aa9
+run_name: Linear Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758770396236
+status: 3
+tags: []
+user_id: omj48

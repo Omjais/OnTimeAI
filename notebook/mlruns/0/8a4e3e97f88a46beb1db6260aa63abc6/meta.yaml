@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/omj48/OneDrive/Desktop/Labmentix%20projects/OnTimeAI/notebook/mlruns/0/8a4e3e97f88a46beb1db6260aa63abc6/artifacts
+end_time: 1758773662499
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8a4e3e97f88a46beb1db6260aa63abc6
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758773653307
+status: 3
+tags: []
+user_id: omj48

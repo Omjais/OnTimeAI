@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/omj48/OneDrive/Desktop/Labmentix%20projects/OnTimeAI/notebook/mlruns/0/c9de408894694822a06dff53bf21de8d/artifacts
+end_time: 1758698655894
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c9de408894694822a06dff53bf21de8d
+run_name: Gradient Boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758698650055
+status: 3
+tags: []
+user_id: omj48

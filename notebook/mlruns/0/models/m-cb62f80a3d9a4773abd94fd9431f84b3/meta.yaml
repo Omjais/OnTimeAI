@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/omj48/OneDrive/Desktop/Labmentix%20projects/OnTimeAI/notebook/mlruns/0/models/m-cb62f80a3d9a4773abd94fd9431f84b3/artifacts
+creation_timestamp: 1758698578366
+experiment_id: '0'
+last_updated_timestamp: 1758698591238
+model_id: m-cb62f80a3d9a4773abd94fd9431f84b3
+model_type: null
+name: Linear Regression_model
+source_run_id: 0fecd872f95f4069b1d707a803eb424c
+status: 2
+status_message: null

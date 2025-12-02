@@ -1,0 +1,42 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "Agent_Age",
+      "Agent_Rating",
+      "Store_Latitude",
+      "Store_Longitude",
+      "Drop_Latitude",
+      "Drop_Longitude",
+      "Weather",
+      "Traffic",
+      "Vehicle",
+      "Area",
+      "Category",
+      "order_hour",
+      "order_dayofweek",
+      "order_is_weekend",
+      "time_to_pickup_min",
+      "distance_km"
+    ],
+    "data": [
+      [
+        22,
+        4.2,
+        26.90294,
+        75.793007,
+        26.96294,
+        75.853007,
+        "Cloudy",
+        "Jam",
+        "motorcycle ",
+        "Metropolitian ",
+        "Kitchen",
+        19.0,
+        6.0,
+        true,
+        15.0,
+        8.938176353487746
+      ]
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/omj48/OneDrive/Desktop/Labmentix%20projects/OnTimeAI/notebook/mlruns/0/models/m-6f6b0d20ae7b4040a3a773f35cd7a9d2/artifacts
+creation_timestamp: 1758698632127
+experiment_id: '0'
+last_updated_timestamp: 1758698638018
+model_id: m-6f6b0d20ae7b4040a3a773f35cd7a9d2
+model_type: null
+name: Random Forest_model
+source_run_id: c11705c51f06482191bd6ae34252c4f4
+status: 2
+status_message: null

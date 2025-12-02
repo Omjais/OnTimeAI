@@ -1,0 +1,44 @@
+artifact_path: file:///c:/Users/omj48/OneDrive/Desktop/Labmentix%20projects/OnTimeAI/notebook/mlruns/0/models/m-373bec1268a34eb0b03a0f00e38eda6d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+is_signature_from_type_hint: false
+mlflow_version: 3.4.0
+model_id: m-373bec1268a34eb0b03a0f00e38eda6d
+model_size_bytes: 147092
+model_uuid: m-373bec1268a34eb0b03a0f00e38eda6d
+prompts: null
+run_id: 6607773ca29b43d1b2d97abd9cbf3d79
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "Agent_Age", "required": true}, {"type": "double",
+    "name": "Agent_Rating", "required": true}, {"type": "double", "name": "Store_Latitude",
+    "required": true}, {"type": "double", "name": "Store_Longitude", "required": true},
+    {"type": "double", "name": "Drop_Latitude", "required": true}, {"type": "double",
+    "name": "Drop_Longitude", "required": true}, {"type": "string", "name": "Weather",
+    "required": true}, {"type": "string", "name": "Traffic", "required": true}, {"type":
+    "string", "name": "Vehicle", "required": true}, {"type": "string", "name": "Area",
+    "required": true}, {"type": "string", "name": "Category", "required": true}, {"type":
+    "double", "name": "order_hour", "required": true}, {"type": "double", "name":
+    "order_dayofweek", "required": true}, {"type": "boolean", "name": "order_is_weekend",
+    "required": true}, {"type": "double", "name": "time_to_pickup_min", "required":
+    true}, {"type": "double", "name": "distance_km", "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-09-25 04:14:31.229729'

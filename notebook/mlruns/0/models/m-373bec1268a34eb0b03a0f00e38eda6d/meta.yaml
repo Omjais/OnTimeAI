@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/omj48/OneDrive/Desktop/Labmentix%20projects/OnTimeAI/notebook/mlruns/0/models/m-373bec1268a34eb0b03a0f00e38eda6d/artifacts
+creation_timestamp: 1758773671159
+experiment_id: '0'
+last_updated_timestamp: 1758773676768
+model_id: m-373bec1268a34eb0b03a0f00e38eda6d
+model_type: null
+name: Gradient Boosting_model
+source_run_id: 6607773ca29b43d1b2d97abd9cbf3d79
+status: 2
+status_message: null
